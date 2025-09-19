@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "252397983076",
+    "project_id": "petrolyt-e26bb",
+    "storage_bucket": "petrolyt-e26bb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:252397983076:android:4109fac301bab581845671",
+        "android_client_info": {
+          "package_name": "com.peettrollyytt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyVU8vERg8nUmMjzNn4GQVtGqx-Si9_80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
